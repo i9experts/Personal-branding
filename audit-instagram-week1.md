@@ -56,3 +56,35 @@
 - More than 15 follows per 1,000 viewers
 - More than 5 comments per reel
 - More than 5 shares per reel
+
+---
+# Reel #2 deep-dive ("Chhota sa jhoot?", 29.8 s)
+| Metric | Value | Read |
+|---|---|---|
+| Views | 1,941 (IG 1,412 · FB 529) | |
+| Avg watch time | **9 s of 30 s** (~30%) | Most people leave right when Baba starts explaining (scene 3 starts at 0:09) |
+| Skip rate | 36.4% (better than your typical) | **The opening works** |
+| Share rate | 0.1% (better than typical) | |
+| Like / save / repost | 2.0% / 0.1% / 0.2% (below typical) | The ending doesn't pay off |
+| Comments | 0 | |
+| Profile visits → follows | 4 → **0** | |
+| Viewers | 91% non-followers · **India 71%**, Pakistan 27% · women 84% · age 18–24 46%, 25–34 35% | Reach went to the wrong country |
+| Views over time | Flat after day 1 | Instagram stopped pushing it after the first test |
+| When people liked it | Mostly 0–3 s | Likes come at the opening, not the ending |
+
+## What it means
+1. **The opening works; the lesson loses people.** Viewers stay for the fight and leave when the explanation starts.
+2. **Instagram is showing the reel to India, not Pakistan.** Roman-Urdu captions, an Indian-accent voice for Alqama and no Pakistani markers make it look like Hindi content. Indian young women don't follow a Karachi parenting page.
+3. **There's no reason to follow** (no face, no "next episode") and **no reason to comment** (no question asked inside the video).
+
+## Changes for episode #4
+- **15–20 seconds total.** Baba's answer is one example in under 8 seconds, then the payoff.
+- **Open loop in the first 2 seconds:** e.g. a caption like "Baba ke ek sawal ne Alqama ko chup kara diya 🤐", so people stay to see how it resolves.
+- **Pakistani signals:**
+  - Urdu-script caption line above the Roman line
+  - Location: Karachi
+  - Hashtags: #pakistaniparents #karachi #urdu
+  - Pakistani cultural details in scenes (chai, Pakistani school uniform)
+- **Alqama's voice:** have your son record his lines and clone it, like Summayya's. That fixes the Indian accent and makes the characters real.
+- **End with Summayya asking the viewer:** "Aap batao — sahi kaun tha, Bhayya ya main? 👇" That's a comment prompt inside the video.
+- **2-second face cameo plus the follow line**, as planned.
