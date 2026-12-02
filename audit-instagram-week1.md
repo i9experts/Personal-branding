@@ -88,3 +88,38 @@
 - **Alqama's voice:** have your son record his lines and clone it, like Summayya's. That fixes the Indian accent and makes the characters real.
 - **End with Summayya asking the viewer:** "Aap batao — sahi kaun tha, Bhayya ya main? 👇" That's a comment prompt inside the video.
 - **2-second face cameo plus the follow line**, as planned.
+
+---
+# Reel #2 vs Reel #3
+| Metric | #2 Chhota sa jhoot | #3 Aakhri samosa | Winner |
+|---|---|---|---|
+| Opening line | "Bhayya! Ye toh jhoot hai!" (accusation) | "Bhayya, aakhri samosa mujhey de na!" (request) | |
+| Skip rate | **36.4%** | 49.5% | #2: a conflict opening beats a request |
+| Avg watch time | 9 s / 30 s | 11 s / 29.5 s | Both lose viewers around 0:09–0:11, when Baba starts |
+| IG views | **1,412** | 299 | #2 |
+| Facebook views | 529 | **618** (67% of total) | Facebook carried #3 |
+| Like rate | 2.0% | **9.1%** | #3 |
+| Share / save rate | 0.1% / 0.1% | **0.5% / 0.5%** | #3: sharing between siblings is more relatable |
+| Comments | 0 | 0 | — |
+| Profile visits → follows | 4 → 0 | 10 → 1 | |
+| Country | India 71% / PK 27% | **PK 60%** / India 36% | #3 was seen more by followers (33%) |
+| Age | 18–24 46% | **25–34 41%** | #3 reached the parents we're aiming for |
+
+## Confirmed patterns (seen in both reels)
+1. **People leave at about 10 seconds, right when the explanation starts.** Baba's part must come earlier and be much shorter. Target 15–20 s.
+2. **An accusation or shock opening keeps people watching better than a request.** Open on a conflict, with action on screen.
+3. **Everyday sibling topics (sharing, food) get the most likes, saves and shares** from Pakistani parents aged 25–34.
+4. **No comments without a question asked inside the video.**
+5. **Facebook now brings 27–67% of views.** Post natively on a Facebook page too and reply to comments there.
+6. **Instagram tests each reel on followers first.** With only 129 followers, a weak first hour (high skip rate) stops distribution. Strong openings matter most at this size.
+
+## Formula for episode #4 onward
+| Time | Beat |
+|---|---|
+| 0–2 s | Shock or accusation line with action on screen, plus an open-loop caption |
+| 2–6 s | The other sibling pushes back |
+| 6–8 s | Summayya asks Baba |
+| 8–14 s | Baba: one everyday example in one sentence |
+| 14–17 s | Payoff / twist |
+| 17–19 s | Summayya asks the viewer an A/B question (the comment prompt) |
+| 19–21 s | 2-second clip of you + "har Mon & Fri" follow line |
