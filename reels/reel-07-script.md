@@ -1,11 +1,11 @@
-# Reel 07 — "Bas ek level aur!" (Summayya ke Sawal #7) — DRAFT for proofreading
+# Reel 07 — "Bas ek level aur!" (Summayya ke Sawal #7) — APPROVED
 Format: 20-sec formula + your follow clip (reused) · Post: Monday 21 Dec, 9:30 PM PKT
 Voices: Babba — Danish Tufail · Summayya — "Sumayya" clone · Alqama — Indal Patel
 Lesson: praying on time (namaz waqt par)
 
 | Sec | Who | Line (Roman Urdu) | Scene |
 |---|---|---|---|
-| 0–2 | Summayya (shocked) | "Bhayya! Azaan ho gayi — aur aap abhi bhi game khel rahe ho?!" | Alqama on the sofa with a game controller; a masjid minaret visible through the window |
+| 0–2 | Summayya (shocked) | "Bhayya! Azaan ho gayi — aur aap abhi bhi game khel rahe hain?!" | Alqama on the sofa with a game controller; a masjid minaret visible through the window |
 | 2–4 | Alqama (not looking up) | "Bas ek level aur, Summayya!" | Alqama glued to the screen |
 | 4–7 | Summayya (to Babba) | "Babba, namaz thodi der baad parh lein toh?" | Summayya turns to Babba, question marks pop |
 | 7–12 | Babba (calm, smiling, one question) | "Alqama, agar main tumhein ice-cream ke liye bulaun… toh bhi 'ek level aur'?" | Babba holds up an ice-cream cone; Alqama's eyes go wide |
