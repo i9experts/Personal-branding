@@ -1,7 +1,7 @@
 # Summayya ke Sawal — Season 2, Episode 1: "Asli Pehalwan" (DRAFT for proofreading)
 
 Length: about 75 sec of story + 3 sec follow clip. Style: 3D Pixar, cinematic, voice + light SFX (no music).
-New character: **Sudais** (4) — calls Babba "**Achey Mamu**", Alqama "**Alqama Bhai**", Summayya "**Summayya Baji**".
+New character: **Sudais** (4) — calls Babba "**Achey Mamu**", Alqama "**Alqama Bhayya**", Summayya "**Summayya Baji**".
 
 Opening caption: "4 saal ke Sudais ka GUSSA… aur Achey Mamu ka jawab!"
 
