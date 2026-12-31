@@ -1,4 +1,4 @@
-# Summayya ke Sawal — Season 2, Episode 2: "Billi ki Dum" (DRAFT v2 for proofreading)
+# Summayya ke Sawal — Season 2, Episode 2: "Billi ki Dum" (APPROVED, built)
 
 (v1 "Toota Cup" dropped — broken cup + jhoot was already done in Season 1, Reel 02.)
 
